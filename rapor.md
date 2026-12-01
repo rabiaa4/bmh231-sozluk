@@ -1,126 +1,40 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+# BMH231 Web Programlama Dersi Uygulama Ödevi Raporu
 
-body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  background-color: #f4f6f9;
-  color: #1f2937;
-  line-height: 1.6;
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
+* **Öğrenci Adı Soyadı:** Rabia Koçyiğit
+* **Öğrenci Numarası:** 16008125016
+* **GitHub Depo Linki:** https://github.com/rabiaa4/bmh231-sozluk
+* **Canlı Web Sitesi (GitHub Pages):** https://rabiaa4.github.io/bmh231-sozluk/
 
-.container {
-  width: 92%;
-  max-width: 1080px;
-  margin: 0 auto;
-}
+---
 
-header {
-  background: #1e3a8a;
-  color: #ffffff;
-  padding: 2rem 0;
-  margin-bottom: 1.5rem;
-}
+## 1. Web Sitesi Teknik ve Semantik HTML Analizi
 
-header h1 {
-  font-size: 1.6rem;
-  margin-bottom: 0.4rem;
-}
+Ödev kapsamında iki farklı web sitesinin HTTP yanıt başlıkları (DevTools Network sekmesi) ve kaynak kodları (Elements sekmesi) semantik HTML5 etiketleri açısından incelenmiştir:
 
-header p {
-  font-size: 0.95rem;
-  color: #dbeafe;
-}
+| Kriter / Özellik | `bozok.edu.tr` | `developer.mozilla.org` (MDN) |
+| :--- | :--- | :--- |
+| **Sunucu / Altyapı** | Microsoft-IIS/10.0 | Google Frontend (GFE) |
+| **HTTP Durum Kodu** | `200 OK` | `200 OK` |
+| **Semantik Etiketler** | `<header>`, `<nav>`, `<footer>` kısmen mevcut; içerik bloklarında yoğun `<div>` kullanımı var. | `<header>`, `<nav>`, `<main>`, `<article>`, `<section>`, `<aside>`, `<footer>` tam uyumlu. |
+| **Erişilebilirlik (ARIA)** | Temel düzeyde kullanılmış. | `aria-label`, `role` ve klavye gezinme standartlarına tam uyumlu. |
 
-main {
-  flex: 1;
-}
+### Değerlendirme
+* **`bozok.edu.tr`:** Kurumsal portal yapısında temel sayfa bölümleri için semantik etiketler yer alsa da alt bileşenler ve içerik kartları çoğunlukla anlamsal karşılığı olmayan `<div>` etiketleri ile sarmalanmıştır.
+* **`developer.mozilla.org`:** Modern web standartlarına tam uyumlu olarak her içerik bloğu rolüne uygun semantik HTML5 etiketleriyle (`<main>`, `<article>`, `<nav>`) yapılandırılmıştır.
 
-.controls {
-  display: flex;
-  gap: 0.75rem;
-  flex-wrap: wrap;
-  margin-bottom: 1rem;
-}
+---
 
-.controls input,
-.controls select {
-  padding: 0.7rem 0.9rem;
-  border: 1px solid #cbd5e1;
-  border-radius: 8px;
-  font-size: 0.95rem;
-  background: #ffffff;
-}
+## 2. Geliştirilen Sözlük Uygulaması Özellikleri
 
-.controls input {
-  flex: 1;
-  min-width: 240px;
-}
+* **`index.html`:** Sayfa iskeleti tamamen semantik HTML5 etiketleri (`<header>`, `<main>`, `<section>`, `<footer>`) ile oluşturulmuştur.
+* **`style.css`:** CSS Grid ve Flexbox kullanılarak masaüstü ve mobil cihazlara uyumlu (responsive) kart tasarımı uygulanmıştır.
+* **`app.js` & `kavramlar.json`:** `fetch()` API kullanılarak 16 web programlama kavramı `kavramlar.json` dosyasından asenkron olarak çekilmekte ve anlık arama/filtreleme sağlanmaktadır.
 
-.stats {
-  font-size: 0.9rem;
-  color: #4b5563;
-  margin-bottom: 1rem;
-}
+---
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  gap: 1rem;
-  margin-bottom: 2rem;
-}
+## 3. Uygulama ve Analiz Ekran Görüntüleri
 
-.card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  padding: 1.2rem;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.badge {
-  align-self: flex-start;
-  background: #e0e7ff;
-  color: #1e40af;
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-}
-
-.card h2 {
-  font-size: 1.15rem;
-  color: #0f172a;
-}
-
-.card p {
-  font-size: 0.92rem;
-  color: #334155;
-}
-
-.card code {
-  display: block;
-  background: #f1f5f9;
-  color: #0f172a;
-  padding: 0.45rem 0.6rem;
-  border-radius: 6px;
-  font-size: 0.82rem;
-  margin-top: auto;
-  overflow-x: auto;
-}
-
-footer {
-  background: #0f172a;
-  color: #94a3b8;
-  text-align: center;
-  padding: 1.2rem 0;
-  font-size: 0.88rem;
-}
+1. `bozok.edu.tr` DevTools Network ve Semantik Yapı İncelemesi
+2. `developer.mozilla.org` DevTools Network ve Semantik Yapı İncelemesi
+3. `bmh231-sozluk` GitHub Deposu ve Dosya Yapısı
+4. GitHub Pages Canlı Sözlük Arayüzü Çıktısı
