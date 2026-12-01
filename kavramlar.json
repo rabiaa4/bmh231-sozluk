@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 2,
+    "tanim": "Alan adlarını sunucunun IP adresine çeviren hiyerarşik sistemdir.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılarak IP adresi bulunur."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 2,
+    "tanim": "İstemci ile sunucu arasında web kaynaklarının aktarılmasını sağlayan istek-yanıt tabanlı protokoldür.",
+    "ornek": "Tarayıcının sunucudan bir web sayfasını istemesi ve sunucunun 200 OK yanıtı dönmesi."
+  },
+  {
+    "id": 3,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 2,
+    "tanim": "İnternet üzerindeki bir kaynağın yerini ve ona hangi protokolle erişileceğini belirten adrestir.",
+    "ornek": "https://ogrenci.bozok.edu.tr/notlar/2026?ders=BMH231 adresi bir URL örneğidir."
+  },
+  {
+    "id": 4,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin dosyalarını ve bu dosyaların tüm değişiklik geçmişini içeren klasördür.",
+    "ornek": "GitHub üzerinde açtığım bmh231-sozluk klasörü benim proje depomdur."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projenin belirli bir andaki durumunun açıklayıcı bir mesajla kaydedilmiş halidir.",
+    "ornek": "README dosyasına adımı ve numaramı ekledikten sonra değişiklikleri kaydetmem bir commit işlemidir."
+  },
+  {
+    "id": 6,
+    "terim": "Dal",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Ana daldaki çalışan kodu bozmadan yeni bir özellik geliştirmeyi sağlayan ayrı çalışma hattıdır.",
+    "ornek": "İletişim sayfası eklerken main dalını bozmamak için iletisim adında yeni bir dal açmak."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "İçeriği görünüşüne göre değil, sayfa içindeki anlamına ve rolüne göre işaretleyen etiketlerdir.",
+    "ornek": "Her yeri div yapmak yerine üst kısım için header, menü için nav, alt bilgi için footer kullanmak."
+  },
+  {
+    "id": 8,
+    "terim": "Kutu Modeli",
+    "ingilizce": "Box Model",
+    "hafta": 5,
+    "tanim": "HTML'deki her öğenin içerik, iç boşluk, kenarlık ve dış boşluktan oluşan bir kutu olarak ele alınmasıdır.",
+    "ornek": "Bir kartın yazısı ile kenarlığı arasına padding ile boşluk bırakmak."
+  },
+  {
+    "id": 9,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek bir eksen boyunca (satır ya da sütun halinde) kolayca hizalamayı sağlayan CSS yerleşim sistemidir.",
+    "ornek": "Üst menüdeki bağlantıları yan yana dizmek ve aralarına boşluk koymak."
+  },
+  {
+    "id": 10,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML belgesini ayrıştırarak bellekte oluşturduğu ve JavaScript ile değiştirilebilen nesne ağacıdır.",
+    "ornek": "JavaScript ile sayfadaki bir başlığın metnini veya rengini anında değiştirmek."
+  },
+  {
+    "id": 11,
+    "terim": "Olay Dinleyici",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama, tuşa basma veya form gönderme gibi hareketlerini bekleyip ilgili fonksiyonu çalıştıran yapıdır.",
+    "ornek": "Koyu tema düğmesine tıklandığında sayfa renklerinin değişmesini sağlayan addEventListener yapısı."
+  },
+  {
+    "id": 12,
+    "terim": "Promise",
+    "ingilizce": "Promise",
+    "hafta": 7,
+    "tanim": "Henüz tamamlanmamış bir asenkron işlemin gelecekteki başarılı veya hatalı sonucunu temsil eden nesnedir.",
+    "ornek": "Kafede sipariş verince aldığımız sıra fişi gibidir; kahve hazır olunca çağrılırız, o sırada başka iş yapabiliriz."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Veriyi anahtar-değer çiftleri halinde metin olarak taşımak için kullanılan, dilden bağımsız veri biçimidir.",
+    "ornek": "Rabia Koçyiğit ve 16008125016 gibi öğrenci bilgilerini sunucu ile tarayıcı arasında taşımak."
+  },
+  {
+    "id": 14,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Sayfayı yenilemeye gerek kalmadan sunucudan asenkron olarak veri çekmeyi veya göndermeyi sağlayan yöntemdir.",
+    "ornek": "Sözlük kavramlarını sayfayı yenilemeden kavramlar.json dosyasından ekrana yüklemek."
+  },
+  {
+    "id": 15,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Kendi görünümü, verisi ve davranışı olan, tekrar kullanılabilen bağımsız arayüz parçasıdır.",
+    "ornek": "Sayfadaki her bir sözlük kartını tek bir şablon olarak tasarlayıp her kavram için yeniden kullanmak."
+  },
+  {
+    "id": 16,
+    "terim": "Durum",
+    "ingilizce": "State",
+    "hafta": 9,
+    "tanim": "Uygulamanın veya bileşenin o anki değişebilen verisidir; durum değiştiğinde ekran otomatik olarak güncellenir.",
+    "ornek": "Arama kutusuna yazdığımız kelimeye veya seçtiğimiz hafta filtresine göre ekrandaki kartların değişmesi."
+  }
+]
