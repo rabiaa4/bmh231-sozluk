@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Web Programlama Sözlüğü</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>BMH231 Web Programlama Kavramlar Sözlüğü</h1>
+      <p>Öğrenci No: <strong>16008125016</strong> | Semantik HTML5, HTTP &amp; DevTools Referansı</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Arama ve Filtreleme">
+      <input type="search" id="aramaKutusu" placeholder="Kavram veya açıklama ara (örn: DOM, IIS, semantik)..." autocomplete="off">
+      <select id="kategoriFiltre" aria-label="Kategori seçin">
+        <option value="Tümü">Tüm Kategoriler</option>
+      </select>
+    </section>
+
+    <p id="sonucBilgisi" class="stats">Kavramlar yükleniyor...</p>
+
+    <section id="kartListesi" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>BMH231 Web Programlama Dersi Uygulama Ödevi &copy; 2026</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
