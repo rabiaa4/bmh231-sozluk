@@ -3,128 +3,200 @@
     "id": 1,
     "terim": "DNS",
     "ingilizce": "Domain Name System",
-    "hafta": 2,
-    "tanim": "Alan adlarını sunucunun IP adresine çeviren hiyerarşik sistemdir.",
-    "ornek": "Tarayıcıya bozok.edu.tr yazınca önce DNS sorgusu yapılarak IP adresi bulunur."
+    "hafta": 3,
+    "tanim": "Alan adlarını sunucuların IP adreslerine çeviren internet rehber sistemidir.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazınca ilgili sunucunun IP adresinin bulunması."
   },
   {
     "id": 2,
     "terim": "HTTP",
-    "ingilizce": "Hypertext Transfer Protocol",
-    "hafta": 2,
-    "tanim": "İstemci ile sunucu arasında web kaynaklarının aktarılmasını sağlayan istek-yanıt tabanlı protokoldür.",
-    "ornek": "Tarayıcının sunucudan bir web sayfasını istemesi ve sunucunun 200 OK yanıtı dönmesi."
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile web sunucusu arasında veri alışverişini sağlayan iletişim protokolüdür.",
+    "ornek": "Bir web sayfasını açarken tarayıcının sunucuya GET isteği göndermesi."
   },
   {
     "id": 3,
-    "terim": "URL",
-    "ingilizce": "Uniform Resource Locator",
-    "hafta": 2,
-    "tanim": "İnternet üzerindeki bir kaynağın yerini ve ona hangi protokolle erişileceğini belirten adrestir.",
-    "ornek": "https://ogrenci.bozok.edu.tr/notlar/2026?ders=BMH231 adresi bir URL örneğidir."
+    "terim": "HTTPS",
+    "ingilizce": "HyperText Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "HTTP protokolünün SSL/TLS sertifikası ile şifrelenmiş güvenli halidir.",
+    "ornek": "Banka sitelerine girerken adres çubuğunda kilit simgesi görünmesi."
   },
   {
     "id": 4,
-    "terim": "Depo",
-    "ingilizce": "Repository",
-    "hafta": 4,
-    "tanim": "Bir projenin dosyalarını ve bu dosyaların tüm değişiklik geçmişini içeren klasördür.",
-    "ornek": "GitHub üzerinde açtığım bmh231-sozluk klasörü benim proje depomdur."
+    "terim": "IP Adresi",
+    "ingilizce": "Internet Protocol Address",
+    "hafta": 3,
+    "tanim": "İnternete bağlı her cihazın ağ üzerinde tanınmasını sağlayan sayısal kimliktir.",
+    "ornek": "192.168.1.1 veya 142.250.187.142 gibi adresler."
   },
   {
     "id": 5,
-    "terim": "Commit",
-    "ingilizce": "Commit",
+    "terim": "Git",
+    "ingilizce": "Version Control System",
     "hafta": 4,
-    "tanim": "Projenin belirli bir andaki durumunun açıklayıcı bir mesajla kaydedilmiş halidir.",
-    "ornek": "README dosyasına adımı ve numaramı ekledikten sonra değişiklikleri kaydetmem bir commit işlemidir."
+    "tanim": "Kodlardaki değişiklikleri takip etmeye ve geçmiş sürümlere dönmeye yarayan sürüm kontrol sistemidir.",
+    "ornek": "Projede yapılan değişiklikleri git commit komutu ile kaydetmek."
   },
   {
     "id": 6,
-    "terim": "Dal",
-    "ingilizce": "Branch",
+    "terim": "Repository",
+    "ingilizce": "Code Repository (Repo)",
     "hafta": 4,
-    "tanim": "Ana daldaki çalışan kodu bozmadan yeni bir özellik geliştirmeyi sağlayan ayrı çalışma hattıdır.",
-    "ornek": "İletişim sayfası eklerken main dalını bozmamak için iletisim adında yeni bir dal açmak."
+    "tanim": "Bir projenin tüm dosyalarının ve değişiklik geçmişinin saklandığı depo alanıdır.",
+    "ornek": "GitHub üzerinde açtığımız bmh231-sozluk deposu."
   },
   {
     "id": 7,
-    "terim": "Semantik HTML",
-    "ingilizce": "Semantic HTML",
-    "hafta": 5,
-    "tanim": "İçeriği görünüşüne göre değil, sayfa içindeki anlamına ve rolüne göre işaretleyen etiketlerdir.",
-    "ornek": "Her yeri div yapmak yerine üst kısım için header, menü için nav, alt bilgi için footer kullanmak."
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projede yapılan değişikliklerin açıklayıcı bir mesajla yerel depoya kaydedilmesi işlemidir.",
+    "ornek": "git commit -m 'Kart yapisi eklendi' komutu."
   },
   {
     "id": 8,
-    "terim": "Kutu Modeli",
-    "ingilizce": "Box Model",
-    "hafta": 5,
-    "tanim": "HTML'deki her öğenin içerik, iç boşluk, kenarlık ve dış boşluktan oluşan bir kutu olarak ele alınmasıdır.",
-    "ornek": "Bir kartın yazısı ile kenarlığı arasına padding ile boşluk bırakmak."
+    "terim": "GitHub Pages",
+    "ingilizce": "GitHub Pages",
+    "hafta": 4,
+    "tanim": "GitHub deposundaki statik HTML, CSS ve JS dosyalarını ücretsiz olarak web sitesi şeklinde yayınlama servisidir.",
+    "ornek": "Projemizi github.io uzantılı bir link üzerinden erişime açmak."
   },
   {
     "id": 9,
-    "terim": "Flexbox",
-    "ingilizce": "Flexible Box Layout",
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
     "hafta": 5,
-    "tanim": "Öğeleri tek bir eksen boyunca (satır ya da sütun halinde) kolayca hizalamayı sağlayan CSS yerleşim sistemidir.",
-    "ornek": "Üst menüdeki bağlantıları yan yana dizmek ve aralarına boşluk koymak."
+    "tanim": "İçeriğin anlamını ve sayfadaki rolünü açıkça ifade eden HTML etiketlerinin kullanılmasıdır.",
+    "ornek": "Sayfa üst kısmı için header, alt kısmı için footer etiketi kullanmak."
   },
   {
     "id": 10,
-    "terim": "DOM",
-    "ingilizce": "Document Object Model",
-    "hafta": 6,
-    "tanim": "Tarayıcının HTML belgesini ayrıştırarak bellekte oluşturduğu ve JavaScript ile değiştirilebilen nesne ağacıdır.",
-    "ornek": "JavaScript ile sayfadaki bir başlığın metnini veya rengini anında değiştirmek."
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 5,
+    "tanim": "Öğeleri tek boyutlu olarak yatay veya dikey eksende esnek şekilde hizalayan CSS düzenidir.",
+    "ornek": "Arama kutusu ve butonları yan yana dizip sığmayınca alt satıra indirmek."
   },
   {
     "id": 11,
-    "terim": "Olay Dinleyici",
-    "ingilizce": "Event Listener",
-    "hafta": 6,
-    "tanim": "Kullanıcının tıklama, tuşa basma veya form gönderme gibi hareketlerini bekleyip ilgili fonksiyonu çalıştıran yapıdır.",
-    "ornek": "Koyu tema düğmesine tıklandığında sayfa renklerinin değişmesini sağlayan addEventListener yapısı."
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Sayfayı hem satır hem de sütun bazında iki boyutlu olarak bölmeye yarayan CSS düzen sistemidir.",
+    "ornek": "Kavram kartlarını geniş ekranda 3 sütun, telefonda tek sütun göstermek."
   },
   {
     "id": 12,
-    "terim": "Promise",
-    "ingilizce": "Promise",
-    "hafta": 7,
-    "tanim": "Henüz tamamlanmamış bir asenkron işlemin gelecekteki başarılı veya hatalı sonucunu temsil eden nesnedir.",
-    "ornek": "Kafede sipariş verince aldığımız sıra fişi gibidir; kahve hazır olunca çağrılırız, o sırada başka iş yapabiliriz."
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Web Design",
+    "hafta": 5,
+    "tanim": "Web sitesinin bilgisayar, tablet ve telefon gibi farklı ekran boyutlarına otomatik uyum sağlamasıdır.",
+    "ornek": "375px telefon ekranında sayfanın sağa sola kaymadan düzgün okunması."
   },
   {
     "id": 13,
-    "terim": "JSON",
-    "ingilizce": "JavaScript Object Notation",
-    "hafta": 7,
-    "tanim": "Veriyi anahtar-değer çiftleri halinde metin olarak taşımak için kullanılan, dilden bağımsız veri biçimidir.",
-    "ornek": "Rabia Koçyiğit ve 16008125016 gibi öğrenci bilgilerini sunucu ile tarayıcı arasında taşımak."
+    "terim": "Box Model",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "HTML öğelerinin içerik, iç boşluk (padding), kenarlık (border) ve dış boşluktan (margin) oluşmasıdır.",
+    "ornek": "Kartların içindeki yazıların kenara yapışmaması için padding vermek."
   },
   {
     "id": 14,
-    "terim": "Fetch API",
-    "ingilizce": "Fetch API",
-    "hafta": 7,
-    "tanim": "Sayfayı yenilemeye gerek kalmadan sunucudan asenkron olarak veri çekmeyi veya göndermeyi sağlayan yöntemdir.",
-    "ornek": "Sözlük kavramlarını sayfayı yenilemeden kavramlar.json dosyasından ekrana yüklemek."
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "HTML belgesinin tarayıcı tarafından ağaç yapısında nesnelere dönüştürülmüş halidir.",
+    "ornek": "JavaScript ile sayfadaki bir başlığın metnini veya rengini değiştirmek."
   },
   {
     "id": 15,
-    "terim": "Bileşen",
-    "ingilizce": "Component",
-    "hafta": 9,
-    "tanim": "Kendi görünümü, verisi ve davranışı olan, tekrar kullanılabilen bağımsız arayüz parçasıdır.",
-    "ornek": "Sayfadaki her bir sözlük kartını tek bir şablon olarak tasarlayıp her kavram için yeniden kullanmak."
+    "terim": "Event Listener",
+    "ingilizce": "Event Listener",
+    "hafta": 6,
+    "tanim": "Kullanıcının tıklama veya tuşa basma gibi etkileşimlerini dinleyip tepki veren JavaScript yapısıdır.",
+    "ornek": "Hafta butonuna tıklandığında sadece o haftanın kartlarını göstermek."
   },
   {
     "id": 16,
-    "terim": "Durum",
-    "ingilizce": "State",
-    "hafta": 9,
-    "tanim": "Uygulamanın veya bileşenin o anki değişebilen verisidir; durum değiştiğinde ekran otomatik olarak güncellenir.",
-    "ornek": "Arama kutusuna yazdığımız kelimeye veya seçtiğimiz hafta filtresine göre ekrandaki kartların değişmesi."
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan ve taşıyan hafif metin tabanlı veri formatıdır.",
+    "ornek": "Kavramların terim, tanım ve hafta bilgilerini kavramlar.json dosyasında tutmak."
+  },
+  {
+    "id": 17,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "Tarayıcı üzerinden sunucuya veya yerel bir dosyaya asenkron ağ istekleri atmayı sağlayan arayüzdür.",
+    "ornek": "fetch('kavramlar.json') koduyla JSON verisini sayfaya çekmek."
+  },
+  {
+    "id": 18,
+    "terim": "Asenkron Programlama",
+    "ingilizce": "Asynchronous Programming",
+    "hafta": 7,
+    "tanim": "Uzun süren işlemlerin (örneğin veri çekme) sayfanın geri kalanını dondurmadan arka planda çalışmasıdır.",
+    "ornek": "async ve await anahtar kelimeleriyle JSON verisinin yüklenmesini beklemek."
+  },
+  {
+    "id": 19,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sayfa içeriğinin sunucuda değil, tarayıcıda JavaScript aracılığıyla oluşturulması stratejisidir.",
+    "ornek": "Sayfa kaynağına bakıldığında boş bir div görünüp içeriğin JS ile dolması."
+  },
+  {
+    "id": 20,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Web sayfasının HTML içeriğinin her istekte sunucu tarafında hazırlanıp tarayıcıya gönderilmesidir.",
+    "ornek": "Haber sitelerinin SEO uyumlu olması için sayfayı sunucuda oluşturması."
+  },
+  {
+    "id": 21,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfaların proje derlenirken önceden HTML olarak üretilip sunucuya konması yöntemidir.",
+    "ornek": "Blog sitelerinin veya şu an hazırladığımız statik HTML sayfasının doğrudan sunulması."
+  },
+  {
+    "id": 22,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "Mevcut arayüz kütüphanelerinin üzerine yönlendirme, SSR ve optimizasyon ekleyen üst çatılardır.",
+    "ornek": "React üzerine kurulu olan Next.js veya Vue üzerine kurulu Nuxt."
+  },
+  {
+    "id": 23,
+    "terim": "REST API",
+    "ingilizce": "Representational State Transfer API",
+    "hafta": 11,
+    "tanim": "İstemci ve sunucu arasında standart HTTP metotlarıyla (GET, POST vb.) veri iletişimi sağlayan mimaridir.",
+    "ornek": "Bir mobil uygulamanın sunucudan ürün listesini JSON olarak istemesi."
+  },
+  {
+    "id": 24,
+    "terim": "Middleware",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen istek ile gönderilen yanıt arasında çalışan ve kontrol/işlem yapan ara yazılımdır.",
+    "ornek": "Kullanıcının oturum açıp açmadığını kontrol eden doğrulama katmanı."
+  },
+  {
+    "id": 25,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanı tablolarını doğrudan SQL yazmadan programlama dilindeki nesnelerle yönetmeyi sağlayan araçtır.",
+    "ornek": "Node.js projelerinde veritabanı işlemleri için Prisma veya Sequelize kullanmak."
   }
 ]
