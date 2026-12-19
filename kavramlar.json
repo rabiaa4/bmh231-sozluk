@@ -1,202 +1,34 @@
 [
-  {
-    "id": 1,
-    "terim": "DNS",
-    "ingilizce": "Domain Name System",
-    "hafta": 3,
-    "tanim": "Alan adlarını sunucuların IP adreslerine çeviren internet rehber sistemidir.",
-    "ornek": "Tarayıcıya bozok.edu.tr yazınca ilgili sunucunun IP adresinin bulunması."
-  },
-  {
-    "id": 2,
-    "terim": "HTTP",
-    "ingilizce": "HyperText Transfer Protocol",
-    "hafta": 3,
-    "tanim": "Tarayıcı ile web sunucusu arasında veri alışverişini sağlayan iletişim protokolüdür.",
-    "ornek": "Bir web sayfasını açarken tarayıcının sunucuya GET isteği göndermesi."
-  },
-  {
-    "id": 3,
-    "terim": "HTTPS",
-    "ingilizce": "HyperText Transfer Protocol Secure",
-    "hafta": 3,
-    "tanim": "HTTP protokolünün SSL/TLS sertifikası ile şifrelenmiş güvenli halidir.",
-    "ornek": "Banka sitelerine girerken adres çubuğunda kilit simgesi görünmesi."
-  },
-  {
-    "id": 4,
-    "terim": "IP Adresi",
-    "ingilizce": "Internet Protocol Address",
-    "hafta": 3,
-    "tanim": "İnternete bağlı her cihazın ağ üzerinde tanınmasını sağlayan sayısal kimliktir.",
-    "ornek": "192.168.1.1 veya 142.250.187.142 gibi adresler."
-  },
-  {
-    "id": 5,
-    "terim": "Git",
-    "ingilizce": "Version Control System",
-    "hafta": 4,
-    "tanim": "Kodlardaki değişiklikleri takip etmeye ve geçmiş sürümlere dönmeye yarayan sürüm kontrol sistemidir.",
-    "ornek": "Projede yapılan değişiklikleri git commit komutu ile kaydetmek."
-  },
-  {
-    "id": 6,
-    "terim": "Repository",
-    "ingilizce": "Code Repository (Repo)",
-    "hafta": 4,
-    "tanim": "Bir projenin tüm dosyalarının ve değişiklik geçmişinin saklandığı depo alanıdır.",
-    "ornek": "GitHub üzerinde açtığımız bmh231-sozluk deposu."
-  },
-  {
-    "id": 7,
-    "terim": "Commit",
-    "ingilizce": "Commit",
-    "hafta": 4,
-    "tanim": "Projede yapılan değişikliklerin açıklayıcı bir mesajla yerel depoya kaydedilmesi işlemidir.",
-    "ornek": "git commit -m 'Kart yapisi eklendi' komutu."
-  },
-  {
-    "id": 8,
-    "terim": "GitHub Pages",
-    "ingilizce": "GitHub Pages",
-    "hafta": 4,
-    "tanim": "GitHub deposundaki statik HTML, CSS ve JS dosyalarını ücretsiz olarak web sitesi şeklinde yayınlama servisidir.",
-    "ornek": "Projemizi github.io uzantılı bir link üzerinden erişime açmak."
-  },
-  {
-    "id": 9,
-    "terim": "Semantik HTML",
-    "ingilizce": "Semantic HTML",
-    "hafta": 5,
-    "tanim": "İçeriğin anlamını ve sayfadaki rolünü açıkça ifade eden HTML etiketlerinin kullanılmasıdır.",
-    "ornek": "Sayfa üst kısmı için header, alt kısmı için footer etiketi kullanmak."
-  },
-  {
-    "id": 10,
-    "terim": "Flexbox",
-    "ingilizce": "Flexible Box Layout",
-    "hafta": 5,
-    "tanim": "Öğeleri tek boyutlu olarak yatay veya dikey eksende esnek şekilde hizalayan CSS düzenidir.",
-    "ornek": "Arama kutusu ve butonları yan yana dizip sığmayınca alt satıra indirmek."
-  },
-  {
-    "id": 11,
-    "terim": "CSS Grid",
-    "ingilizce": "CSS Grid Layout",
-    "hafta": 5,
-    "tanim": "Sayfayı hem satır hem de sütun bazında iki boyutlu olarak bölmeye yarayan CSS düzen sistemidir.",
-    "ornek": "Kavram kartlarını geniş ekranda 3 sütun, telefonda tek sütun göstermek."
-  },
-  {
-    "id": 12,
-    "terim": "Duyarlı Tasarım",
-    "ingilizce": "Responsive Web Design",
-    "hafta": 5,
-    "tanim": "Web sitesinin bilgisayar, tablet ve telefon gibi farklı ekran boyutlarına otomatik uyum sağlamasıdır.",
-    "ornek": "375px telefon ekranında sayfanın sağa sola kaymadan düzgün okunması."
-  },
-  {
-    "id": 13,
-    "terim": "Box Model",
-    "ingilizce": "CSS Box Model",
-    "hafta": 5,
-    "tanim": "HTML öğelerinin içerik, iç boşluk (padding), kenarlık (border) ve dış boşluktan (margin) oluşmasıdır.",
-    "ornek": "Kartların içindeki yazıların kenara yapışmaması için padding vermek."
-  },
-  {
-    "id": 14,
-    "terim": "DOM",
-    "ingilizce": "Document Object Model",
-    "hafta": 6,
-    "tanim": "HTML belgesinin tarayıcı tarafından ağaç yapısında nesnelere dönüştürülmüş halidir.",
-    "ornek": "JavaScript ile sayfadaki bir başlığın metnini veya rengini değiştirmek."
-  },
-  {
-    "id": 15,
-    "terim": "Event Listener",
-    "ingilizce": "Event Listener",
-    "hafta": 6,
-    "tanim": "Kullanıcının tıklama veya tuşa basma gibi etkileşimlerini dinleyip tepki veren JavaScript yapısıdır.",
-    "ornek": "Hafta butonuna tıklandığında sadece o haftanın kartlarını göstermek."
-  },
-  {
-    "id": 16,
-    "terim": "JSON",
-    "ingilizce": "JavaScript Object Notation",
-    "hafta": 7,
-    "tanim": "Verileri anahtar-değer çiftleri halinde saklayan ve taşıyan hafif metin tabanlı veri formatıdır.",
-    "ornek": "Kavramların terim, tanım ve hafta bilgilerini kavramlar.json dosyasında tutmak."
-  },
-  {
-    "id": 17,
-    "terim": "Fetch API",
-    "ingilizce": "Fetch API",
-    "hafta": 7,
-    "tanim": "Tarayıcı üzerinden sunucuya veya yerel bir dosyaya asenkron ağ istekleri atmayı sağlayan arayüzdür.",
-    "ornek": "fetch('kavramlar.json') koduyla JSON verisini sayfaya çekmek."
-  },
-  {
-    "id": 18,
-    "terim": "Asenkron Programlama",
-    "ingilizce": "Asynchronous Programming",
-    "hafta": 7,
-    "tanim": "Uzun süren işlemlerin (örneğin veri çekme) sayfanın geri kalanını dondurmadan arka planda çalışmasıdır.",
-    "ornek": "async ve await anahtar kelimeleriyle JSON verisinin yüklenmesini beklemek."
-  },
-  {
-    "id": 19,
-    "terim": "CSR",
-    "ingilizce": "Client-Side Rendering",
-    "hafta": 10,
-    "tanim": "Sayfa içeriğinin sunucuda değil, tarayıcıda JavaScript aracılığıyla oluşturulması stratejisidir.",
-    "ornek": "Sayfa kaynağına bakıldığında boş bir div görünüp içeriğin JS ile dolması."
-  },
-  {
-    "id": 20,
-    "terim": "SSR",
-    "ingilizce": "Server-Side Rendering",
-    "hafta": 10,
-    "tanim": "Web sayfasının HTML içeriğinin her istekte sunucu tarafında hazırlanıp tarayıcıya gönderilmesidir.",
-    "ornek": "Haber sitelerinin SEO uyumlu olması için sayfayı sunucuda oluşturması."
-  },
-  {
-    "id": 21,
-    "terim": "SSG",
-    "ingilizce": "Static Site Generation",
-    "hafta": 10,
-    "tanim": "Sayfaların proje derlenirken önceden HTML olarak üretilip sunucuya konması yöntemidir.",
-    "ornek": "Blog sitelerinin veya şu an hazırladığımız statik HTML sayfasının doğrudan sunulması."
-  },
-  {
-    "id": 22,
-    "terim": "Meta-Framework",
-    "ingilizce": "Meta-Framework",
-    "hafta": 10,
-    "tanim": "Mevcut arayüz kütüphanelerinin üzerine yönlendirme, SSR ve optimizasyon ekleyen üst çatılardır.",
-    "ornek": "React üzerine kurulu olan Next.js veya Vue üzerine kurulu Nuxt."
-  },
-  {
-    "id": 23,
-    "terim": "REST API",
-    "ingilizce": "Representational State Transfer API",
-    "hafta": 11,
-    "tanim": "İstemci ve sunucu arasında standart HTTP metotlarıyla (GET, POST vb.) veri iletişimi sağlayan mimaridir.",
-    "ornek": "Bir mobil uygulamanın sunucudan ürün listesini JSON olarak istemesi."
-  },
-  {
-    "id": 24,
-    "terim": "Middleware",
-    "ingilizce": "Middleware",
-    "hafta": 11,
-    "tanim": "Sunucuya gelen istek ile gönderilen yanıt arasında çalışan ve kontrol/işlem yapan ara yazılımdır.",
-    "ornek": "Kullanıcının oturum açıp açmadığını kontrol eden doğrulama katmanı."
-  },
-  {
-    "id": 25,
-    "terim": "ORM",
-    "ingilizce": "Object-Relational Mapping",
-    "hafta": 11,
-    "tanim": "Veritabanı tablolarını doğrudan SQL yazmadan programlama dilindeki nesnelerle yönetmeyi sağlayan araçtır.",
-    "ornek": "Node.js projelerinde veritabanı işlemleri için Prisma veya Sequelize kullanmak."
-  }
+  { "terim": "Git", "hafta": 3, "tanim": "Dosyalardaki değişiklikleri zaman içinde takip etmeyi sağlayan sürüm kontrol sistemidir." },
+  { "terim": "Repository (Depo)", "hafta": 3, "tanim": "Bir projenin tüm dosyalarının ve değişiklik geçmişinin saklandığı alandır." },
+  { "terim": "Commit", "hafta": 4, "tanim": "Projede yapılan değişikliklerin bir açıklama mesajıyla yerel depoya kaydedilmesidir." },
+  { "terim": "Push", "hafta": 4, "tanim": "Yerelde yapılan commit'lerin GitHub gibi uzak bir depoya gönderilmesi işlemidir." },
+  { "terim": "GitHub Pages", "hafta": 4, "tanim": "Statik web sitelerini doğrudan bir GitHub deposu üzerinden ücretsiz yayınlamaya yarayan hizmettir." },
+  { "terim": "Branch (Dal)", "hafta": 4, "tanim": "Ana kodu bozmadan yeni özellikler geliştirmek için oluşturulan bağımsız çalışma hattıdır." },
+  { "terim": "HTML", "hafta": 5, "tanim": "Web sayfalarının iskeletini ve içeriğini oluşturmak için kullanılan işaretleme dilidir." },
+  { "terim": "Semantik Etiket", "hafta": 5, "tanim": "İçeriğin anlamını belirten header, main, article ve footer gibi HTML etiketleridir." },
+  { "terim": "CSS", "hafta": 5, "tanim": "HTML ile oluşturulan sayfaların renk, yazı tipi ve yerleşim gibi görsel stillerini tanımlar." },
+  { "terim": "Flexbox", "hafta": 5, "tanim": "Öğeleri tek boyutlu (yatay veya dikey) olarak kolayca hizalamayı sağlayan CSS yerleşim modelidir." },
+  { "terim": "CSS Grid", "hafta": 5, "tanim": "Sayfayı satır ve sütunlara bölerek iki boyutlu düzen kurmayı sağlayan CSS sistemidir." },
+  { "terim": "Responsive Tasarım", "hafta": 5, "tanim": "Web sitesinin telefon, tablet ve bilgisayar ekranlarına uyumlu şekilde görünmesidir." },
+  { "terim": "DOM", "hafta": 6, "tanim": "Tarayıcının HTML belgesini JavaScript ile değiştirilebilen bir ağaç yapısı olarak temsil etmesidir." },
+  { "terim": "Event (Olay)", "hafta": 6, "tanim": "Kullanıcının tıklama, yazı yazma veya sayfa yükleme gibi tarayıcıda gerçekleştirdiği eylemlerdir." },
+  { "terim": "addEventListener", "hafta": 6, "tanim": "Bir HTML öğesinde belirli bir olay gerçekleştiğinde çalışacak fonksiyonu bağlayan yöntemdir." },
+  { "terim": "createElement", "hafta": 6, "tanim": "JavaScript ile bellek üzerinde yeni bir HTML etiketi oluşturmak için kullanılan metottur." },
+  { "terim": "textContent", "hafta": 6, "tanim": "Bir HTML öğesinin içindeki düz metni güvenli bir şekilde okumayı veya değiştirmeyi sağlar." },
+  { "terim": "classList.toggle", "hafta": 6, "tanim": "Bir öğede belirtilen CSS sınıfı varsa kaldırmaya, yoksa eklemeye yarayan metottur." },
+  { "terim": "JSON", "hafta": 7, "tanim": "Verileri anahtar-değer çiftleri hâlinde saklayan ve taşımayı kolaylaştıran hafif veri biçimidir." },
+  { "terim": "fetch", "hafta": 7, "tanim": "Tarayıcıdan bir sunucuya veya dosyaya HTTP isteği gönderip veri çekmeyi sağlayan API'dir." },
+  { "terim": "async / await", "hafta": 7, "tanim": "Asenkron işlemleri daha okunabilir ve senkron kod gibi yazmayı sağlayan JavaScript anahtar kelimeleridir." },
+  { "terim": "Promise", "hafta": 7, "tanim": "İleride tamamlanacak veya başarısız olacak asenkron bir işlemin sonucunu temsil eden nesnedir." },
+  { "terim": "HTTP Durum Kodu", "hafta": 7, "tanim": "Sunucunun bir isteğe verdiği yanıtın sonucunu belirten 200 veya 404 gibi sayısal kodlardır." },
+  { "terim": "try / catch", "hafta": 7, "tanim": "Çalışma sırasında oluşabilecek hataları yakalayıp uygulamanın çökmesini önleyen kontrol yapısıdır." },
+  { "terim": "Client-Side Rendering (CSR)", "hafta": 8, "tanim": "Sayfa içeriğinin sunucuda değil, tarayıcıda JavaScript çalıştırılarak oluşturulması yöntemidir." },
+  { "terim": "Server-Side Rendering (SSR)", "hafta": 8, "tanim": "HTML içeriğinin her istekte sunucu tarafında oluşturulup tarayıcıya hazır gönderilmesidir." },
+  { "terim": "Durum (State)", "hafta": 9, "tanim": "Bir uygulamanın o anki verisini ve arayüzde ne gösterileceğini belirleyen bilgidir." },
+  { "terim": "Bileşen (Component)", "hafta": 9, "tanim": "Arayüzün tekrar kullanılabilir ve kendi mantığına sahip küçük parçalar hâlinde yazılmasıdır." },
+  { "terim": "SEO", "hafta": 10, "tanim": "Web sitelerinin arama motorlarında daha üst sıralarda ve doğru görünmesi için yapılan çalışmalardır." },
+  { "terim": "API", "hafta": 11, "tanim": "Farklı yazılım bileşenlerinin birbirleriyle belirli kurallar çerçevesinde iletişim kurmasını sağlar." },
+  { "terim": "Static Site Generation (SSG)", "hafta": 11, "tanim": "Sayfaların kullanıcı isteği gelmeden önce derleme aşamasında HTML olarak üretilmesidir." },
+  { "terim": "Web Erişilebilirliği", "hafta": 12, "tanim": "Web sitelerinin engelli bireyler dâhil herkes tarafından rahatça kullanılabilmesidir." }
 ]
