@@ -1,86 +1,54 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BMH231 Kavram Sözlüğü - Rabia Koçyiğit</title>
-    <link rel="stylesheet" href="stil.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü</title>
+  <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
 </head>
 <body>
+  <header>
+    <div class="ust-bar">
+      <h1>BMH231 Kavram Sözlüğü</h1>
+      <button id="tema-dugmesi" type="button">Koyu Tema</button>
+    </div>
+    <p>Web Programlama dersi kavramları ve kısa açıklamaları</p>
+  </header>
 
-    <header>
-        <h1>BMH231 Web Programlama Kavram Sözlüğü</h1>
-        <p>Web programlama dersi boyunca öğrendiğimiz temel kavramları içeren kişisel sözlüğüm.</p>
-        <p><strong>Hazırlayan:</strong> Rabia Koçyiğit</p>
-    </header>
+  <main>
+    <section class="kontroller">
+      <input 
+        type="text" 
+        id="arama-kutusu" 
+        placeholder="Terim veya tanım ara..."
+        aria-label="Kavram ara"
+      >
 
-    <section class="arac-cubugu">
-        <div class="arama-kutusu">
-            <label for="arama">Kavram Ara:</label>
-            <input type="search" id="arama" placeholder="Terim yazın...">
-        </div>
-        <div class="hafta-dugmeleri">
-            <button type="button">Tümü</button>
-            <button type="button">Hafta 3</button>
-            <button type="button">Hafta 4</button>
-            <button type="button">Hafta 5</button>
-            <button type="button">Hafta 7</button>
-            <button type="button">Hafta 10</button>
-            <button type="button">Hafta 11</button>
-        </div>
+      <div id="hafta-dugmeleri" class="hafta-grubu">
+        <button class="hafta-btn secili" data-hafta="tumu">Tümü</button>
+        <button class="hafta-btn" data-hafta="3">Hafta 3</button>
+        <button class="hafta-btn" data-hafta="4">Hafta 4</button>
+        <button class="hafta-btn" data-hafta="5">Hafta 5</button>
+        <button class="hafta-btn" data-hafta="6">Hafta 6</button>
+        <button class="hafta-btn" data-hafta="7">Hafta 7</button>
+        <button class="hafta-btn" data-hafta="8">Hafta 8</button>
+        <button class="hafta-btn" data-hafta="9">Hafta 9</button>
+        <button class="hafta-btn" data-hafta="10">Hafta 10</button>
+        <button class="hafta-btn" data-hafta="11">Hafta 11</button>
+        <button class="hafta-btn" data-hafta="12">Hafta 12</button>
+      </div>
     </section>
 
-    <main class="kart-listesi">
-        <!-- Hafta 3 Kavramları -->
-        <article class="kart">
-            <h2>DNS <span class="ingilizce">Domain Name System</span></h2>
-            <p class="etiket">Hafta 3</p>
-            <p>Alan adlarını (örneğin bozok.edu.tr) bilgisayarların anlayabileceği IP adreslerine çeviren sistemdir.</p>
-            <p class="ornek"><strong>Örnek:</strong> Tarayıcıya site adını yazdığımızda arka planda sunucunun IP adresinin bulunması.</p>
-        </article>
+    <p id="durum-mesaji">Kavramlar yükleniyor...</p>
+    <p id="sayac-bilgisi"></p>
 
-        <article class="kart">
-            <h2>HTTP <span class="ingilizce">HyperText Transfer Protocol</span></h2>
-            <p class="etiket">Hafta 3</p>
-            <p>İstemci (tarayıcı) ile sunucu arasında veri alışverişini sağlayan temel iletişim protokolüdür.</p>
-            <p class="ornek"><strong>Örnek:</strong> Bir web sayfasını açmak için tarayıcının sunucuya GET isteği göndermesi.</p>
-        </article>
+    <!-- Kartlar JavaScript ile buraya eklenecek -->
+    <section id="kart-listesi" class="kart-izgara"></section>
+  </main>
 
-        <!-- Hafta 5 Kavramları -->
-        <article class="kart">
-            <h2>Semantik HTML <span class="ingilizce">Semantic HTML</span></h2>
-            <p class="etiket">Hafta 5</p>
-            <p>Sayfadaki içeriğin anlamını ve görevini hem tarayıcıya hem geliştiriciye açıkça belirten HTML etiketleridir.</p>
-            <p class="ornek"><strong>Örnek:</strong> Her yer için div kullanmak yerine header, main, article ve footer etiketlerini kullanmak.</p>
-        </article>
-
-        <article class="kart">
-            <h2>Flexbox <span class="ingilizce">Flexible Box Layout</span></h2>
-            <p class="etiket">Hafta 5</p>
-            <p>CSS'te öğeleri tek bir eksende (yatay veya dikey) kolayca hizalamak ve dağıtmak için kullanılan düzen modelidir.</p>
-            <p class="ornek"><strong>Örnek:</strong> Üst menüdeki butonları yan yana dizmek ve ekran küçülünce alt satıra geçirmek.</p>
-        </article>
-
-        <!-- Hafta 10 Kavramı -->
-        <article class="kart">
-            <h2>CSR <span class="ingilizce">Client-Side Rendering</span></h2>
-            <p class="etiket">Hafta 10</p>
-            <p>Sayfa içeriğinin sunucuda değil, kullanıcının tarayıcısında JavaScript çalıştırılarak oluşturulması yöntemidir.</p>
-            <p class="ornek"><strong>Örnek:</strong> React ile yapılan sitelerde ilk başta boş bir HTML gelip içeriğin sonradan dolması.</p>
-        </article>
-
-        <!-- Hafta 11 Kavramı -->
-        <article class="kart">
-            <h2>REST API <span class="ingilizce">Representational State Transfer</span></h2>
-            <p class="etiket">Hafta 11</p>
-            <p>Farklı uygulamaların internet üzerinden HTTP metotlarını kullanarak veri alışverişi yapmasını sağlayan mimaridir.</p>
-            <p class="ornek"><strong>Örnek:</strong> Ön yüz uygulamasının sunucudan kullanıcı bilgilerini JSON formatında çekmesi.</p>
-        </article>
-    </main>
-
-    <footer>
-        <p>BMH231 Web Programlama | Öğrenci No: 16008125016 | 2026</p>
-    </footer>
-
+  <footer>
+    <p>BMH231 Web Programlama - 2026-2027 Güz</p>
+  </footer>
 </body>
 </html>
